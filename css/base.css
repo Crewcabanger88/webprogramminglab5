@@ -1,0 +1,94 @@
+* { box-sizing: border-box; }
+
+:root{
+  --bg:#0b0f14;
+  --panel:#0f1620;
+  --panel2:#0c121a;
+  --panel3:#111b26;
+  --text:#e6edf3;
+  --muted:#9fb0c0;
+  --border:#2a3542;
+  --accent:#d24a43;
+}
+
+html,body{ height:100%; margin:0; }
+
+body{
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+.wrapper{
+  width: 100%;
+  min-height: 100dvh;
+}
+
+h1,h2,h3,p,li,a{
+  overflow-wrap:anywhere;
+  word-break:break-word;
+}
+
+p{ line-height:1.5; margin:10px 0; }
+h2{ margin:0 0 10px; }
+h3{ margin:14px 0 8px; color:var(--muted); }
+
+/* menu */
+nav ul{ margin:0; padding-left:18px; }
+nav li{ margin:8px 0; }
+nav a{ color:var(--text); text-decoration:none; }
+nav a:hover{ color:var(--accent); text-decoration:underline; }
+
+/* badges */
+.badge{
+  display:inline-block;
+  background:#070a0f;
+  border:1px solid var(--border);
+  padding:8px 12px;
+}
+.badge h1,.badge h2{
+  margin:0;
+  font-size:18px;
+  font-weight:800;
+  letter-spacing:0.3px;
+}
+
+/* images */
+img{ max-width:100%; height:auto; display:block; }
+
+.page-img{
+  margin:12px auto 0;
+  border:1px solid var(--border);
+  max-width:80%;
+  max-height:260px;
+  height:auto;
+  object-fit:contain;
+}
+
+/* blocks base look */
+.block-1{ background:var(--panel); padding:18px; border-bottom:1px solid var(--border); }
+.block-2{ background:var(--panel2); padding:16px; }
+.block-3{ background:var(--panel3); padding:12px 14px; border-bottom:1px solid var(--border); }
+.block-4{ background:#0b1017; padding:16px; }
+.block-5{ background:var(--panel2); padding:16px; }
+.block-6{
+  background:var(--panel);
+  padding:18px;
+  border-top:1px solid var(--border);
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:12px;
+}
+
+/* no inner scrolls */
+.block-2,.block-4,.block-5{ overflow:visible; }
+
+.footer-note{ color:var(--muted); margin:0; }
+
+/* mobile common */
+@media (max-width:620px){
+  .page-img{ max-width:100%; max-height:180px; }
+  .block-6{ align-items:center; }
+}

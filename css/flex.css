@@ -1,0 +1,56 @@
+@import url("./base.css");
+
+/* Flex layout using wrapper groups (middle / right-zone / main-row) */
+.grid{
+  display:flex;
+  flex-direction:column;
+  width:100%;
+  min-height:100dvh;
+}
+
+.middle{
+  display:flex;
+  flex:1;
+  min-height:0;
+}
+
+.block-2{
+  width:28%;
+  border-right:1px solid var(--border);
+}
+
+.right-zone{
+  display:flex;
+  flex-direction:column;
+  flex:1;
+  min-width:0;
+}
+
+.block-3{
+  width:100%;
+}
+
+.main-row{
+  display:flex;
+  flex:1;
+  min-height:0;
+}
+
+.block-4{
+  flex:1;
+  min-width:0;
+}
+
+.block-5{
+  width:22%;
+  border-left:1px solid var(--border);
+  min-width:0;
+}
+
+/* mobile */
+@media (max-width:620px){
+  .middle{ flex-direction:column; }
+  .block-2{ width:100%; border-right:none; border-bottom:1px solid var(--border); }
+  .main-row{ flex-direction:column; }
+  .block-5{ width:100%; border-left:none; border-top:1px solid var(--border); }
+}

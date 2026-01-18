@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dota 2 Hub — Grid</title>
+  <link rel="stylesheet" href="css/grid.css">
+</head>
+<body>
+
+<div class="wrapper">
+  <div class="grid">
+
+    <!-- HEADER (1 + x) -->
+    <header id="block-1">
+      <div id="block-x">
+        <h1>Dota 2 Hub</h1>
+      </div>
+      <p>Dota — це гра про рішення, таймінги та контроль карти.</p>
+    </header>
+
+    <!-- LEFT MENU (2) -->
+    <aside class="menu" id="block-2">
+      <h2>Меню</h2>
+      <nav>
+        <ul>
+          <li><a href="#">Grid</a></li>
+          <li><a href="#">Flex</a></li>
+          <li><a href="#">Classic</a></li>
+        </ul>
+      </nav>
+      <p>
+        Grid-версія використовує двовимірну сітку для побудови макета сторінки.
+      </p>
+    </aside>
+
+    <!-- TOP BAR (3) -->
+    <section class="top-bar" id="block-3">
+      <p>
+        Контроль вижену та обʼєктивів часто важливіший за кількість вбивств.
+      </p>
+    </section>
+
+    <!-- MAIN CONTENT (4) -->
+    <main id="block-4">
+      <h2>Головний контент</h2>
+      <p>
+        Ця сторінка реалізована з використанням CSS Grid.
+      </p>
+
+      <img
+        class="page-img hero-img"
+        src="img/index.jpg"
+        alt="Dota 2 map"
+      >
+
+      <p>
+        На мобільних пристроях макет перебудовується в один стовпець.
+      </p>
+
+      <!-- MIN / MAX FORM -->
+      <div id="minmax-area">
+        <h3>Min / Max (10 чисел)</h3>
+        <form id="minmax-form" class="grid-10">
+          <input type="number" name="n" required>
+          <input type="number" name="n" required>
+          <input type="number" name="n" required>
+          <input type="number" name="n" required>
+          <input type="number" name="n" required>
+          <input type="number" name="n" required>
+          <input type="number" name="n" required>
+          <input type="number" name="n" required>
+          <input type="number" name="n" required>
+          <input type="number" name="n" required>
+          <button type="submit">Порахувати</button>
+        </form>
+      </div>
+    </main>
+
+    <!-- RIGHT SIDEBAR (5) -->
+    <aside class="side" id="block-5">
+      <h3>Коротко</h3>
+      <p>Smoke → pickoff → objective.</p>
+
+      <label>
+        <input type="checkbox" id="bold-toggle">
+        Жирний текст при focus
+      </label>
+    </aside>
+
+    <!-- FOOTER (6 + y) -->
+    <footer id="block-6">
+      <span>Grid layout</span>
+
+      <img
+        id="table-trigger"
+        src="img/index.jpg"
+        alt="trigger"
+        style="width:50px; cursor:pointer"
+      >
+
+      <span id="block-y"><strong>GG WP</strong></span>
+
+      <div id="table-ui" hidden></div>
+    </footer>
+
+  </div>
+</div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

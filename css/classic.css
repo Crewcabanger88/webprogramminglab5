@@ -1,0 +1,100 @@
+@import url("./base.css");
+
+/* ===== sticky footer (no flex/grid) ===== */
+:root{
+  --footer-h: 72px;
+}
+
+.wrapper{
+  min-height: 100dvh;
+}
+
+/* content area reserves space for footer */
+.content{
+  padding-bottom: var(--footer-h);
+}
+
+/* footer pulls up into reserved space */
+.block-6{
+  height: var(--footer-h);
+  margin-top: calc(var(--footer-h) * -1);
+  display: block;          
+  width: 100%;
+  border-top: 1px solid var(--border);
+  background: var(--panel);
+  padding: 18px;
+}
+
+/* align footer text without flex */
+.footer-note{
+  float: left;
+  margin: 0;
+  color: var(--muted);
+}
+
+.block-6 .badge{
+  float: right;
+}
+
+/* clear footer floats */
+.block-6::after{
+  content:"";
+  display:block;
+  clear:both;
+}
+
+/* ===== classic float layout (variant 3) ===== */
+
+/* full width top */
+.block-1{ width: 100%; }
+
+/* left column */
+.block-2{
+  float:left;
+  width:28%;
+  border-right:1px solid var(--border);
+}
+
+/* right column */
+.block-5{
+  float:right;
+  width:22%;
+  border-left:1px solid var(--border);
+}
+
+/* top-right bar */
+.block-3{
+  margin-left:28%;
+  margin-right:22%;
+}
+
+/* center */
+.block-4{
+  margin-left:28%;
+  margin-right:22%;
+}
+
+/* clearfix for content floats */
+.content::after{
+  content:"";
+  display:block;
+  clear:both;
+}
+
+/* ===== mobile stacking ===== */
+@media (max-width:620px){
+  :root{ --footer-h: 84px; }
+
+  .block-2, .block-5{
+    float:none;
+    width:100%;
+    border:none;
+  }
+
+  .block-3, .block-4{
+    margin:0;
+  }
+
+  .block-2{ border-bottom:1px solid var(--border); }
+  .block-5{ border-top:1px solid var(--border); }
+}
